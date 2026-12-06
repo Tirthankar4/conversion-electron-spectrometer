@@ -1,0 +1,6 @@
+# Standard batch-mode run macro for the SPICE conversion electron simulation.
+# Usage from build directory:  ./sim macros/run.mac
+# Or pass event count via UI:  /run/beamOn <N>
+
+/run/initialize
+/run/beamOn 10000
